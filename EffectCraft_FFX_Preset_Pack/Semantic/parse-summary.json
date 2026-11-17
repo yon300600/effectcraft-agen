@@ -1,0 +1,227 @@
+{
+  "format": "effectcraft-ffx-parse-summary-v1",
+  "preset_count": 15,
+  "integrity_pass_count": 15,
+  "results": [
+    {
+      "filename": "main twitch shake.ffx",
+      "sha256": "8c6e59e6893d7d435e1690f567d9c041215b411a9024f4856f826c71772f22db",
+      "effect_stack": [
+        "Motion Tile",
+        "BCC Lens Blur OBS",
+        "Twitch",
+        "S_Shake",
+        "Exposure"
+      ],
+      "effect_count": 5,
+      "ldat_stream_count": 4,
+      "decoded_keyframe_count": 12,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "main twixtor.ffx",
+      "sha256": "3867db92eab1446d4fe22f2585daf1a9a46513a92e1621273772188b881d5f4d",
+      "effect_stack": [
+        "Twixtor"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 4,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "Microwave rotation zoom anticlockwise.ffx",
+      "sha256": "948d82a8ca5a3eb775b91b5854dfb6197aca279f3906017fbcefbb43fd989a88",
+      "effect_stack": [
+        "S_BlurMoCurves"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 2,
+      "decoded_keyframe_count": 4,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "Microwave rotation zoom clockwise.ffx",
+      "sha256": "0ac40a8d4d52f80aaa8a33caac8cd4d45f33c0f0b698f1f6cf3f977fd9e417ba",
+      "effect_stack": [
+        "S_BlurMoCurves"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 2,
+      "decoded_keyframe_count": 4,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "microwave twixtor.ffx",
+      "sha256": "ef998416189e9e13757fbdd184be059a4aa92c35082df21ed05e5001d7163f02",
+      "effect_stack": [
+        "Twixtor"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 2,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "microwave zoom.ffx",
+      "sha256": "5cdef6f28af0493d3871e0c1b0b2827b00654ea9d412c8cb8c72b7d3dfd36db9",
+      "effect_stack": [
+        "S_BlurMoCurves"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 2,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "skew shake.ffx",
+      "sha256": "29f7992fe4bdb3c6f94d1ee4e49393548bc452e1b87fb360030508390303ea68",
+      "effect_stack": [
+        "Motion Tile",
+        "Transform",
+        "S_Shake"
+      ],
+      "effect_count": 3,
+      "ldat_stream_count": 2,
+      "decoded_keyframe_count": 6,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "smooth zoom in.ffx",
+      "sha256": "1db110b70cea58dc24257e7a9985836dd7aee62b49603f21315a860479b07b30",
+      "effect_stack": [
+        "S_BlurMoCurves"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 2,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "smooth zoom out.ffx",
+      "sha256": "73ddd27ed79e23adefd91670164cb05a7a35b8bfe06ada7a81f895b9f73bd49b",
+      "effect_stack": [
+        "S_BlurMoCurves"
+      ],
+      "effect_count": 1,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 2,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "text effect 1.ffx",
+      "sha256": "86bc9b83921083b2070c7734437c911441939e37e0bc2a04faeb221ca9281305",
+      "effect_stack": [
+        "S_TextureCells",
+        "Deep Glow",
+        "Drop Shadow",
+        "Drop Shadow",
+        "Gaussian Blur"
+      ],
+      "effect_count": 5,
+      "ldat_stream_count": 2,
+      "decoded_keyframe_count": 5,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "text effect 2.ffx",
+      "sha256": "23d606cc6a2abda07ee282ffc306783c59af47cb7a3a353be616ce662666c99b",
+      "effect_stack": [
+        "Fractal Noise",
+        "Tritone",
+        "Deep Glow",
+        "Drop Shadow",
+        "Drop Shadow",
+        "Gaussian Blur"
+      ],
+      "effect_count": 6,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 4,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "text effect 3.ffx",
+      "sha256": "1e73f7637378d00735bf522808aaa7977677e0ff0bd05356e1c6433e231b3c02",
+      "effect_stack": [
+        "Fractal Noise",
+        "S_EmbossShiny",
+        "CC Toner",
+        "BCC Rays Puffy",
+        "S_WarpChroma",
+        "Drop Shadow",
+        "Bevel Alpha",
+        "Deep Glow",
+        "Drop Shadow",
+        "Gaussian Blur"
+      ],
+      "effect_count": 10,
+      "ldat_stream_count": 2,
+      "decoded_keyframe_count": 5,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "text effect 4.ffx",
+      "sha256": "b13a5940984e2ed022427b6fbb30712bc9e81b190cfbc9c6fd4aae74de4b976f",
+      "effect_stack": [
+        "Gradient Ramp",
+        "Drop Shadow",
+        "Bevel Alpha",
+        "Deep Glow",
+        "Drop Shadow",
+        "Gaussian Blur"
+      ],
+      "effect_count": 6,
+      "ldat_stream_count": 2,
+      "decoded_keyframe_count": 5,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "text effect 5.ffx",
+      "sha256": "cd54b51deb67490f4a6c4c29673e53e1df1a3b5f795a4291916627ea9d028c3b",
+      "effect_stack": [
+        "Fractal Noise",
+        "Tint",
+        "Bevel Alpha",
+        "Drop Shadow",
+        "Deep Glow",
+        "Drop Shadow",
+        "Drop Shadow",
+        "S_ScanLines",
+        "Turbulent Displace",
+        "Gaussian Blur"
+      ],
+      "effect_count": 10,
+      "ldat_stream_count": 1,
+      "decoded_keyframe_count": 4,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    },
+    {
+      "filename": "turbulent shake.ffx",
+      "sha256": "8cde0fa8a74181809fe36cb66ff80b4675833dc0a1f16d945cb3f2bcc396541b",
+      "effect_stack": [
+        "Motion Tile",
+        "S_Shake",
+        "Turbulent Displace"
+      ],
+      "effect_count": 3,
+      "ldat_stream_count": 3,
+      "decoded_keyframe_count": 9,
+      "opaque_stream_count": 0,
+      "parsing": "typed where verified; raw data preserved"
+    }
+  ]
+}

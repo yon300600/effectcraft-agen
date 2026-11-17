@@ -1,0 +1,687 @@
+{
+  "format": "effectcraft-source-animation-actions-v1",
+  "actions": {
+    "shakeTurbulent": {
+      "source_file": "turbulent shake.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 3,
+          "source_effect": "Turbulent Displace",
+          "source_parameter": "Amount",
+          "source_match_name": "ADBE Turbulent Displace-0002",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Turbulent Displace",
+          "target_parameter": "amount",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 674304,
+              "time_base": 30720,
+              "time_seconds": 21.95,
+              "value": 0.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.33333333,
+              "out_speed": 0.0,
+              "out_influence": 0.33333333,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 688640,
+              "time_base": 30720,
+              "time_seconds": 22.416666666666668,
+              "value": 53.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": 5.836444699980348e-06,
+              "in_influence": 0.0001,
+              "out_speed": -2.9117307747128507e-05,
+              "out_influence": 0.0001,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 705024,
+              "time_base": 30720,
+              "time_seconds": 22.95,
+              "value": 0.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": -1.2480968848649354e-05,
+              "in_influence": 0.5375871544277246,
+              "out_speed": 0.0,
+              "out_influence": 0.33333333,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        },
+        {
+          "source_effect_order": 3,
+          "source_effect": "Turbulent Displace",
+          "source_parameter": "Size",
+          "source_match_name": "ADBE Turbulent Displace-0003",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Turbulent Displace",
+          "target_parameter": "size",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 674304,
+              "time_base": 30720,
+              "time_seconds": 21.95,
+              "value": 2.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.33333333,
+              "out_speed": 5.836444699980348e-06,
+              "out_influence": 0.8651967575879157,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 688640,
+              "time_base": 30720,
+              "time_seconds": 22.416666666666668,
+              "value": 24.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": 5.836444699980348e-06,
+              "in_influence": 0.0001,
+              "out_speed": 1.4391593225582255e-05,
+              "out_influence": 0.0001,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 705024,
+              "time_base": 30720,
+              "time_seconds": 22.95,
+              "value": 120.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": -1.9836968562003676e-05,
+              "in_influence": 1.0,
+              "out_speed": 0.0,
+              "out_influence": 0.33333333,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    },
+    "shakeSkew": {
+      "source_file": "skew shake.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 2,
+          "source_effect": "Transform",
+          "source_parameter": "Skew",
+          "source_match_name": "ADBE Geometry2-0005",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Geometry2",
+          "target_parameter": "skew",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 674304,
+              "time_base": 30720,
+              "time_seconds": 21.95,
+              "value": 0.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.33333333,
+              "out_speed": 1.9611205236766636,
+              "out_influence": 0.8922505118324497,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 688640,
+              "time_base": 30720,
+              "time_seconds": 22.416666666666668,
+              "value": 26.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": 1614.0807032372577,
+              "in_influence": 0.023210580008370535,
+              "out_speed": -1848.638745595704,
+              "out_influence": 0.018757152557373046,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 705024,
+              "time_base": 30720,
+              "time_seconds": 22.95,
+              "value": 0.0,
+              "in_interpolation": [
+                "Bezier"
+              ],
+              "out_interpolation": [
+                "Bezier"
+              ],
+              "in_speed": -0.7137203536880959,
+              "in_influence": 0.9343949125653076,
+              "out_speed": 0.0,
+              "out_influence": 0.33333333,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    },
+    "text1": {
+      "source_file": "text effect 1.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 5,
+          "source_effect": "Gaussian Blur",
+          "source_parameter": "Blurriness",
+          "source_match_name": "ADBE Gaussian Blur 2-0001",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Gaussian Blur 2",
+          "target_parameter": "blurriness",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 1031168,
+              "time_base": 30720,
+              "time_seconds": 33.56666666666667,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1059840,
+              "time_base": 30720,
+              "time_seconds": 34.5,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1135616,
+              "time_base": 30720,
+              "time_seconds": 36.96666666666667,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1162752,
+              "time_base": 30720,
+              "time_seconds": 37.85,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    },
+    "text2": {
+      "source_file": "text effect 2.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 6,
+          "source_effect": "Gaussian Blur",
+          "source_parameter": "Blurriness",
+          "source_match_name": "ADBE Gaussian Blur 2-0001",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Gaussian Blur 2",
+          "target_parameter": "blurriness",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 1031168,
+              "time_base": 30720,
+              "time_seconds": 33.56666666666667,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1059840,
+              "time_base": 30720,
+              "time_seconds": 34.5,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1135616,
+              "time_base": 30720,
+              "time_seconds": 36.96666666666667,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1162752,
+              "time_base": 30720,
+              "time_seconds": 37.85,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    },
+    "text3": {
+      "source_file": "text effect 3.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 10,
+          "source_effect": "Gaussian Blur",
+          "source_parameter": "Blurriness",
+          "source_match_name": "ADBE Gaussian Blur 2-0001",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Gaussian Blur 2",
+          "target_parameter": "blurriness",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 1031168,
+              "time_base": 30720,
+              "time_seconds": 33.56666666666667,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1059840,
+              "time_base": 30720,
+              "time_seconds": 34.5,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1135616,
+              "time_base": 30720,
+              "time_seconds": 36.96666666666667,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1162752,
+              "time_base": 30720,
+              "time_seconds": 37.85,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    },
+    "text4": {
+      "source_file": "text effect 4.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 6,
+          "source_effect": "Gaussian Blur",
+          "source_parameter": "Blurriness",
+          "source_match_name": "ADBE Gaussian Blur 2-0001",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Gaussian Blur 2",
+          "target_parameter": "blurriness",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 1031168,
+              "time_base": 30720,
+              "time_seconds": 33.56666666666667,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1059840,
+              "time_base": 30720,
+              "time_seconds": 34.5,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1135616,
+              "time_base": 30720,
+              "time_seconds": 36.96666666666667,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1162752,
+              "time_base": 30720,
+              "time_seconds": 37.85,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    },
+    "text5": {
+      "source_file": "text effect 5.ffx",
+      "tracks": [
+        {
+          "source_effect_order": 10,
+          "source_effect": "Gaussian Blur",
+          "source_parameter": "Blurriness",
+          "source_match_name": "ADBE Gaussian Blur 2-0001",
+          "source_type": "Unknown",
+          "target_effect": "ADBE Gaussian Blur 2",
+          "target_parameter": "blurriness",
+          "time_policy": "source absolute seconds (unchanged)",
+          "keyframes": [
+            {
+              "ticks": 1031168,
+              "time_base": 30720,
+              "time_seconds": 33.56666666666667,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1059840,
+              "time_base": 30720,
+              "time_seconds": 34.5,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1135616,
+              "time_base": 30720,
+              "time_seconds": 36.96666666666667,
+              "value": 0.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            },
+            {
+              "ticks": 1162752,
+              "time_base": 30720,
+              "time_seconds": 37.85,
+              "value": 20.0,
+              "in_interpolation": [
+                "Linear"
+              ],
+              "out_interpolation": [
+                "Linear"
+              ],
+              "in_speed": 0.0,
+              "in_influence": 0.0,
+              "out_speed": 0.0,
+              "out_influence": 0.0,
+              "source_flags": 0,
+              "temporal_continuous": false,
+              "source_spatial_code": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

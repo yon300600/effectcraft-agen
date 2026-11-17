@@ -1,0 +1,208 @@
+{
+  "format": "effectcraft-script-extension-v1",
+  "pack_name": "EffectCraft FFX Preset Pack",
+  "pack_version": "0.1.0-preverification",
+  "target_application": "EffectCraft",
+  "target_api": "After Effects-style scripting object model and ScriptUI panel (public project API)",
+  "source_container": "ffx-lossless-json-wrapper-v1 / RIFX-FaFX",
+  "installer_entry": "Installer/Install-Windows.ps1",
+  "panel": "Scripts/FFX Preset Pack.jsx",
+  "preset_count": 15,
+  "presets": [
+    {
+      "id": "zoom.microwave_rotation_anticlockwise",
+      "original_name": "Microwave rotation zoom anticlockwise",
+      "source_file": "Microwave rotation zoom anticlockwise.ffx",
+      "group": "Zoom",
+      "implementation": "native layer Scale and Rotation keyframes; easing approximation",
+      "dependencies": [
+        "EffectCraft scripting API"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "zoomCCW"
+    },
+    {
+      "id": "zoom.microwave_rotation_clockwise",
+      "original_name": "Microwave rotation zoom clockwise",
+      "source_file": "Microwave rotation zoom clockwise.ffx",
+      "group": "Zoom",
+      "implementation": "native layer Scale and Rotation keyframes; easing approximation",
+      "dependencies": [
+        "EffectCraft scripting API"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "zoomCW"
+    },
+    {
+      "id": "zoom.microwave_zoom",
+      "original_name": "microwave zoom",
+      "source_file": "microwave zoom.ffx",
+      "group": "Zoom",
+      "implementation": "native Scale pulse keyframes; transform blur not emulated",
+      "dependencies": [
+        "EffectCraft scripting API"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "microwaveZoom"
+    },
+    {
+      "id": "zoom.smooth_zoom_in",
+      "original_name": "smooth zoom in",
+      "source_file": "smooth zoom in.ffx",
+      "group": "Zoom",
+      "implementation": "native Scale keyframes with Bezier interpolation",
+      "dependencies": [
+        "EffectCraft scripting API"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "zoomIn"
+    },
+    {
+      "id": "zoom.smooth_zoom_out",
+      "original_name": "smooth zoom out",
+      "source_file": "smooth zoom out.ffx",
+      "group": "Zoom",
+      "implementation": "native Scale keyframes with Bezier interpolation",
+      "dependencies": [
+        "EffectCraft scripting API"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "zoomOut"
+    },
+    {
+      "id": "twixtor.microwave",
+      "original_name": "microwave twixtor",
+      "source_file": "microwave twixtor.ffx",
+      "group": "Twixtor",
+      "implementation": "native Timewarp effect; Frame Mix mode and 65% speed approximation",
+      "dependencies": [
+        "EffectCraft native Timewarp"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "twixtorMicrowave"
+    },
+    {
+      "id": "twixtor.main",
+      "original_name": "main twixtor",
+      "source_file": "main twixtor.ffx",
+      "group": "Twixtor",
+      "implementation": "native Timewarp effect; Pixel Motion mode and 40% speed approximation",
+      "dependencies": [
+        "EffectCraft native Timewarp"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "twixtorMain"
+    },
+    {
+      "id": "shake.turbulent",
+      "original_name": "turbulent shake",
+      "source_file": "turbulent shake.ffx",
+      "group": "Shake",
+      "implementation": "Source-matched Turbulent Displace Amount and Size keyframes plus native Tile; Sapphire S_Shake remains unmapped",
+      "dependencies": [
+        "EffectCraft native Tile",
+        "EffectCraft native Turbulent Displace"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "shakeTurbulent"
+    },
+    {
+      "id": "shake.skew",
+      "original_name": "skew shake",
+      "source_file": "skew shake.ffx",
+      "group": "Shake",
+      "implementation": "Source-matched Transform Skew keyframes on native Geometry; Sapphire S_Shake remains unmapped",
+      "dependencies": [
+        "EffectCraft native Transform"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "shakeSkew"
+    },
+    {
+      "id": "shake.main_twitch",
+      "original_name": "main twitch shake",
+      "source_file": "main twitch shake.ffx",
+      "group": "Shake",
+      "implementation": "Native Tile, Gaussian Blur and Exposure only; no fabricated motion keys; BCC/Twitch/Sapphire source animation remains unmapped",
+      "dependencies": [
+        "EffectCraft built-ins only"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "shakeMain"
+    },
+    {
+      "id": "text.effect_1",
+      "original_name": "text effect 1",
+      "source_file": "text effect 1.ffx",
+      "group": "Text",
+      "implementation": "editable text layer + native Cell Pattern, Glow, Drop Shadow, Gaussian Blur stack; decoded Gaussian Blur animation mapped to native Blurriness, other source tracks remain partial",
+      "dependencies": [
+        "EffectCraft native effects"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "text1"
+    },
+    {
+      "id": "text.effect_2",
+      "original_name": "text effect 2",
+      "source_file": "text effect 2.ffx",
+      "group": "Text",
+      "implementation": "editable text layer + native Fractal Noise, Tritone, Glow, Drop Shadow, Gaussian Blur stack; decoded Gaussian Blur animation mapped to native Blurriness, other source tracks remain partial",
+      "dependencies": [
+        "EffectCraft native effects"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "text2"
+    },
+    {
+      "id": "text.effect_3",
+      "original_name": "text effect 3",
+      "source_file": "text effect 3.ffx",
+      "group": "Text",
+      "implementation": "editable text layer + native Fractal Noise, Emboss, Tritone, Lens Flare substitute, Turbulent Displace, Bevel, Glow, Shadow, Blur; decoded Gaussian Blur animation mapped to native Blurriness, other source tracks remain partial",
+      "dependencies": [
+        "EffectCraft native effects"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "text3"
+    },
+    {
+      "id": "text.effect_4",
+      "original_name": "text effect 4",
+      "source_file": "text effect 4.ffx",
+      "group": "Text",
+      "implementation": "editable text layer + native Ramp, Drop Shadow, Bevel, Glow and Gaussian Blur stack; decoded Gaussian Blur animation mapped to native Blurriness, other source tracks remain partial",
+      "dependencies": [
+        "EffectCraft native effects"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "text4"
+    },
+    {
+      "id": "text.effect_5",
+      "original_name": "text effect 5",
+      "source_file": "text effect 5.ffx",
+      "group": "Text",
+      "implementation": "editable text layer + native Fractal Noise, Tint, Bevel, Shadows, Glow, Venetian Blinds substitute, Turbulent Displace and Blur; decoded Gaussian Blur animation mapped to native Blurriness, other source tracks remain partial",
+      "dependencies": [
+        "EffectCraft native effects"
+      ],
+      "fidelity": "PARTIAL",
+      "action_id": "text5"
+    }
+  ],
+  "validation": {
+    "original_binary_count": 15,
+    "original_binary_sha256_and_size": "PASS (offline; see semantic parse summary)",
+    "runtime_load_apply_render_project_reopen": "UNVERIFIED: EffectCraft executable/runtime is not installed in the build environment",
+    "native_after_effects_ffx_import": "not claimed or attempted",
+    "third_party_plugin_runtime_dependency": false,
+    "decoded_source_keyframes": 70,
+    "raw_keyframe_and_parameter_payloads_preserved": true,
+    "decoded_stream_count": 26,
+    "opaque_unsupported_stream_count": 0,
+    "source_animation_mapped_properties": 8,
+    "source_animation_mapped_actions": 7,
+    "source_animation_mapping": "PASS offline keyframe-record comparisons for the mapped subset only; the remaining source animation is unmapped"
+  }
+}
